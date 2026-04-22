@@ -3,6 +3,7 @@
 ## Spring Security
 
 - [Servlet 아키텍처](spring-security-servlet-architecture)
+- [Servlet 아키텍처 (Kafka 스타일 비교안)](spring-security-servlet-architecture-kafka-style)
 
 ## 대기열
 
