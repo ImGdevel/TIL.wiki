@@ -14,11 +14,21 @@
 - [Servlet 아키텍처 (Kafka 스타일 비교안)](spring-security-servlet-architecture-kafka-style)
 - [Servlet 아키텍처 (블로그 스타일 비교안)](spring-security-servlet-architecture-blog-style)
 
-## 대기열
+## Redis / Messaging
 
-- Redis / Messaging
-- JPA / Persistence
-- JavaScript / Async
+- [Redis 개요와 캐싱](redis-overview-and-caching)
+- [메시징 패턴: MQ, Pub/Sub, Stream, Kafka](messaging-patterns-pubsub-stream-kafka)
+
+## JPA / Persistence
+
+- [엔티티와 매핑 설계](jpa-entity-and-mapping-design)
+- [조회와 캐시 전략](jpa-query-and-cache-strategies)
+
+## JavaScript / Async
+
+- [비동기 기초](javascript-async-fundamentals)
+- [이벤트 루프](javascript-event-loop)
+- [비동기 전략과 쓰레드 풀 관리](async-strategy-and-thread-pool-management)
 
 ## 기준
 
