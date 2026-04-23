@@ -4,9 +4,11 @@
 - [인증 아키텍처](spring-security-authentication-architecture)
 - [Filter Chain 예외 처리](spring-security-filter-chain-exception-handling)
 - [CORS](spring-security-cors)
+- [CORS 원인 추적](spring-security-cors-troubleshooting)
 - [CSRF](spring-security-csrf)
 - [커스텀 필터 설계](spring-security-custom-filter-design)
 - [필터 베이스 클래스 선택](spring-filter-base-classes)
+- [JWT 필터 배치](spring-security-jwt-filter-positioning)
 
 ## Redis / Messaging
 
