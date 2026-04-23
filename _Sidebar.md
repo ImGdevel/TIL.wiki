@@ -67,8 +67,3 @@
 
 - [Jackson과 JSON 처리](jackson-json-processing)
 - [Spring AOP 핵심 개념](spring-aop-pointcut-advice-advisor)
-
-## 비교안
-
-- [Servlet 아키텍처 (Kafka 스타일 비교안)](spring-security-servlet-architecture-kafka-style)
-- [Servlet 아키텍처 (블로그 스타일 비교안)](spring-security-servlet-architecture-blog-style)

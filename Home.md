@@ -15,11 +15,6 @@
 - [JWT 필터 배치](spring-security-jwt-filter-positioning)
 - [hasRole vs hasAuthority](spring-security-hasrole-vs-hasauthority)
 
-## Spring Security 비교안
-
-- [Servlet 아키텍처 (Kafka 스타일 비교안)](spring-security-servlet-architecture-kafka-style)
-- [Servlet 아키텍처 (블로그 스타일 비교안)](spring-security-servlet-architecture-blog-style)
-
 ## Redis / Messaging
 
 - [Redis 개요와 캐싱](redis-overview-and-caching)
