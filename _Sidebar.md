@@ -24,6 +24,7 @@
 
 - [함수 선언과 this](javascript-function-declarations-and-this)
 - [비동기 기초](javascript-async-fundamentals)
+- [Promise](javascript-promise)
 - [이벤트 루프](javascript-event-loop)
 - [비동기 전략과 쓰레드 풀 관리](async-strategy-and-thread-pool-management)
 - [WebSocket과 SSE](websocket-and-sse)
